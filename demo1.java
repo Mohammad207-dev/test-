@@ -1,0 +1,1 @@
+console.log('this is java file in demo1')
